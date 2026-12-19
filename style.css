@@ -67,7 +67,8 @@ h1 {
 .final {
   position: absolute;
   top: 25px;
-  left: 160px;
+  left: 50%;
+  transform: translateX(-50%);
   font-size: clamp(20px, 4vw, 30px);
 }
 
@@ -96,7 +97,6 @@ h1 {
 .opt-button:hover {
   border-radius: 15px;
   border: 2px solid white;
-  font-size: 20px;
   box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.2);
   cursor: pointer;
 }
@@ -172,7 +172,7 @@ h1 {
   position: absolute;
   top: 35%;
   left: 38%;
-  transform: translateX(35%, 30%);
+  transform: translateX(-50%, -50%);
   color: black;
   font-size: large;
   background-color: white;
