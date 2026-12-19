@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="start-section">
+        <h1>Quiz App</h1>
+        <div class="select-option">
+          <select name="subject" id="subject">
+            <option value="" disabled selected hidden>Subject</option>
+
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+          </select>
+
+          <select name="level" id="level">
+            <option value="" disabled selected hidden>Level</option>
+
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </div>
+
+        <button class="start-btn">Start</button>
+      </div>
+      <div class="question-section">
+        <p class="timer"></p>
+        <h2 class="question"></h2>
+        <div class="options"></div>
+        <button class="next">Next</button>
+      </div>
+
+      <div class="result-section">
+        <h2 class="final"></h2>
+        <h2 class="result">Result</h2>
+        <p class="score-text"></p>
+        <button class="restart-btn">Restart</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
