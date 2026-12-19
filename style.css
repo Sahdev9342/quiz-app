@@ -171,8 +171,8 @@ h1 {
 .scoreText {
   position: absolute;
   top: 35%;
-  left: 30%;
-  transform: translateX(-50%, -50%);
+  left: 50%;
+  transform: translateX(-50%);
   color: black;
   font-size: large;
   background-color: white;
